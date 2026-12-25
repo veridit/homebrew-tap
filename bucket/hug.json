@@ -1,18 +1,18 @@
 {
-    "version": "2612.0.54",
+    "version": "2612.0.55",
     "description": "Memory and tasks for AI coding agents and people, in every harness",
     "homepage": "https://github.com/veridit/hug",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/veridit/hug/releases/download/v2612.0.54/hug_2612.0.54_windows_amd64.zip",
-            "hash": "75b584933fe528dde05da41077b6de531c932b93dedf90e52596bf04c6e2908b",
-            "extract_dir": "hug_2612.0.54_windows_amd64"
+            "url": "https://github.com/veridit/hug/releases/download/v2612.0.55/hug_2612.0.55_windows_amd64.zip",
+            "hash": "e02bef7b6c04cc336c2d323e02ee7e2b13422d31d0d2cccea1da79d314c5832f",
+            "extract_dir": "hug_2612.0.55_windows_amd64"
         },
         "arm64": {
-            "url": "https://github.com/veridit/hug/releases/download/v2612.0.54/hug_2612.0.54_windows_arm64.zip",
-            "hash": "233676ea8591983634f2726628b9a96faa54140877ffb010cd177ea257847f10",
-            "extract_dir": "hug_2612.0.54_windows_arm64"
+            "url": "https://github.com/veridit/hug/releases/download/v2612.0.55/hug_2612.0.55_windows_arm64.zip",
+            "hash": "97f54a168925f2234c7955987b305d7b6fab470d008070114241c207b39b4303",
+            "extract_dir": "hug_2612.0.55_windows_arm64"
         }
     },
     "bin": ["hug.exe", "muninn.exe", "huginn.exe"],
